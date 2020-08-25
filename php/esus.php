@@ -11,12 +11,12 @@
                     <img src="assets/img/clients-image/1.png" alt="image">
                 </a>
             </div>
-            <!--
             <div class="single-clients-logo">
-                <a href="#">
+                <a href="http://cachoeira.hegi.com.br:8080/esus/">
                     <img src="assets/img/clients-image/2.png" alt="image">
                 </a>
             </div>
+            <!--
 
             <div class="single-clients-logo">
                 <a href="#">
