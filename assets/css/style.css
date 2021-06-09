@@ -76,7 +76,9 @@ img {
   max-width: 100%;
   height: auto;
 }
-
+.drax{
+  display: none;
+}
 .d-table {
   width: 100%;
   height: 100%;
