@@ -7,12 +7,12 @@
 
         <div class="clients-logo-list align-items-center">
             <div class="single-clients-logo drax">
-                <a href="http://aurilandia.hegi.com.br:8080/esus/#/pec">
+                <a href="http://aurilandia.hegi.com.br">
                     <img src="assets/img/clients-image/1.png" alt="image">
                 </a>
             </div>
             <div class="single-clients-logo drax">
-                <a href="http://cachoeira.hegi.com.br:8080/esus/">
+                <a href="http://cachoeira.hegi.com.br">
                     <img src="assets/img/clients-image/2.png" alt="image">
                 </a>
             </div>
@@ -36,7 +36,7 @@
             </div> 
 
             <div class="single-clients-logo">
-                <a href="http://jandaia.hegi.com.br:8080/esus/#/pec">
+                <a href="http://jandaia.hegi.com.br">
                     <img src="assets/img/clients-image/6.png" alt="image">
                 </a>
             </div>
@@ -59,7 +59,7 @@
                 </a>
             </div>
             <div class="single-clients-logo">
-                <a href="http://varjao.hegi.com.br:8080/esus/#/pec">
+                <a href="http://varjao.hegi.com.br">
                     <img src="assets/img/clients-image/10.png" alt="varjao">
                 </a>
             </div>
