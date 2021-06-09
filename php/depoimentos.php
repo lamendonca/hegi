@@ -60,6 +60,11 @@
                     <img src="assets/img/clients-image/9.png" alt="image">
                 </a>
             </div>
+            <div class="single-clients-logo">
+                <a href="#">
+                    <img src="assets/img/clients-image/13.png" alt="image">
+                </a>
+            </div>
         </div>
     </div>
 </section>

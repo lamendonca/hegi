@@ -43,12 +43,14 @@
 
                     <div class="col-lg-4 col-md-6 col-sm-6">
                         <div class="single-footer-widget">
-                            <h3>Contactos</h3>
+                            <h3>Contatos</h3>
 
                             <ul class="footer-contact-info">
                                 <li>Endereço: <a href="https://www.google.com/maps/dir//R.+Dez,+135-1,+Para%C3%BAna+-+GO,+75980-000/@-16.9499655,-50.4436379,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x9360e94d6a752d03:0xe59047c53ab3e0e7!2m2!1d-50.4421555!2d-16.9498119!3e0" target="_blank">Rua 10 Quadra C Lote 2 Setor Parque dos Buritis - Paraúna - Goiás</a></li>
                                 <li>Email: <a href="mailto:contato@hegi.com.br">contato@hegi.com.br</a></li>
                                 <li>WhatsApp: <a href="https://api.whatsapp.com/send?phone=+5564999377599&text=Gostaria%20de%20falar%20com%20voce%20sobre%20a%20assessoria%20HEGI">+55 (64) 99937 7599</a></li>
+                                <li>WhatsApp: <a href="https://api.whatsapp.com/send?phone=+5564999512871&text=Gostaria%20de%20falar%20com%20voce%20sobre%20a%20assessoria%20HEGI">+55 (64) 99951 2871</a></li>
+                                
                             </ul>
                             
                             <ul class="social">
