@@ -24,13 +24,13 @@
             </div>
 
             <div class="single-clients-logo ">
-                <a href="#">
+                <a href="http://firminopolis.hegi.com.br">
                     <img src="assets/img/clients-image/4.png" alt="firminopolis">
                 </a>
             </div>
 
             <div class="single-clients-logo drax">
-                <a href="#">
+                <a href="http://indiara.hegi.com.br">
                     <img src="assets/img/clients-image/5.png" alt="indiara">
                 </a>
             </div> 
@@ -42,19 +42,19 @@
             </div>
             
             <div class="single-clients-logo drax">
-                <a href="#">
+                <a href="http://joviania.hegi.com.br">
                     <img src="assets/img/clients-image/7.png" alt="joviania">
                 </a>
             </div>
 
             <div class="single-clients-logo drax">
-                <a href="#">
+                <a href="http://palminopolis.hegi.com.br">
                     <img src="assets/img/clients-image/8.png" alt="palminopolis">
                 </a>
             </div>
 
             <div class="single-clients-logo drax">
-                <a href="#">
+                <a href="http://palmeirasdegoias.hegi.com.br">
                     <img src="assets/img/clients-image/9.png" alt="palmeiras-de-goias">
                 </a>
             </div>
@@ -64,7 +64,7 @@
                 </a>
             </div>
             <div class="single-clients-logo drax">
-                <a href="http://varjao.hegi.com.br">
+                <a href="http://palmeirasdegoias.hegi.com.br">
                     <img src="assets/img/clients-image/11.png" alt="palmeiras-de-goias">
                 </a>
             </div>
@@ -74,27 +74,27 @@
                 </a>
             </div>
             <div class="single-clients-logo drax">
-                <a href="http://acreuna.hegi.com.br">
+                <a href="http://guapo.hegi.com.br">
                     <img src="assets/img/clients-image/14.png" alt="guapo">
                 </a>
             </div>
             <div class="single-clients-logo drax">
-                <a href="http://acreuna.hegi.com.br">
+                <a href="http://montividiu.hegi.com.br">
                     <img src="assets/img/clients-image/15.png" alt="montividiu">
                 </a>
             </div>
             <div class="single-clients-logo drax">
-                <a href="http://acreuna.hegi.com.br">
+                <a href="http://saojoaodaparauna.hegi.com.br">
                     <img src="assets/img/clients-image/16.png" alt="sao-joao-da-parauna">
                 </a>
             </div>
             <div class="single-clients-logo ">
-                <a href="http://acreuna.hegi.com.br">
+                <a href="http://turvania.hegi.com.br">
                     <img src="assets/img/clients-image/17.png" alt="turvania">
                 </a>
             </div>
             <div class="single-clients-logo drax">
-                <a href="http://acreuna.hegi.com.br">
+                <a href="http://vicentinopolis.hegi.com.br">
                     <img src="assets/img/clients-image/17.png" alt="vicentinopolis">
                 </a>
             </div>
