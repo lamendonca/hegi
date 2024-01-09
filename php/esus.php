@@ -63,7 +63,7 @@
                     <img src="assets/img/clients-image/10.png" alt="varjao">
                 </a>
             </div>
-            <div class="single-clients-logo">
+            <div class="single-clients-logo drax">
                 <a href="http://acreuna.hegi.com.br">
                     <img src="assets/img/clients-image/13.png" alt="acreuna">
                 </a>

@@ -620,7 +620,7 @@ Navbar Area CSS
 .spacle-nav .navbar .navbar-nav .nav-item a {
   font-size: 15px;
   font-weight: 500;
-  color: white;
+  color: #2b438e;
   padding-left: 0;
   padding-right: 0;
   padding-top: 30px;
@@ -632,7 +632,7 @@ Navbar Area CSS
 .spacle-nav .navbar .navbar-nav .nav-item a:hover,
 .spacle-nav .navbar .navbar-nav .nav-item a:focus,
 .spacle-nav .navbar .navbar-nav .nav-item a.active {
-  color: white;
+  color: #2b438e;
 }
 
 .spacle-nav .navbar .navbar-nav .nav-item a i {
