@@ -63,7 +63,7 @@
                     <img src="assets/img/clients-image/10.png" alt="varjao">
                 </a>
             </div>
-            <div class="single-clients-logo">
+            <div class="single-clients-logo drax">
                 <a href="http://varjao.hegi.com.br">
                     <img src="assets/img/clients-image/11.png" alt="palmeiras-de-goias">
                 </a>
